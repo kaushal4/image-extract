@@ -1,0 +1,9 @@
+{
+  "food_item": "pizza",
+  "properties": "Check if the image shows a pizza with visible toppings and a well-cooked crust. The pizza should be appetizing and clearly visible.",
+  "input": "pizza_resturants.json",
+  "max_images_to_download": 6,
+  "images_per_model": 3,
+  "output_csv": "output.csv"
+}
+

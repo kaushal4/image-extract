@@ -1,0 +1,9 @@
+{
+  "food_item": "pizza",
+  "properties": "Check if the image shows a pizza. The image should be a good fit of the pizza with minimal distractions. It should be a complete pizza without any parts cut off.",
+  "restaurant": "Pizzeria Sei",
+  "max_images_to_download": 6,
+  "images_per_model": 3,
+  "output_csv": "output.csv"
+}
+

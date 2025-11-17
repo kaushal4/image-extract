@@ -1,0 +1,40 @@
+# Environment variables
+.env
+
+# Output folders and files
+temp/
+valid_images/
+output.csv
+*.csv
+
+# Log files
+*.log
+image_extraction.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
